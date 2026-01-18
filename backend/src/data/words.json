@@ -1,0 +1,332 @@
+{
+    "domains": {
+        "animals": {
+            "words": [
+                "Elephant",
+                "Dolphin",
+                "Eagle",
+                "Tiger",
+                "Penguin",
+                "Giraffe",
+                "Octopus",
+                "Kangaroo",
+                "Butterfly",
+                "Cheetah",
+                "Owl",
+                "Whale",
+                "Panda",
+                "Peacock",
+                "Koala"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Elephant",
+                    "spy": "Mammoth"
+                },
+                {
+                    "agent": "Dolphin",
+                    "spy": "Whale"
+                },
+                {
+                    "agent": "Eagle",
+                    "spy": "Hawk"
+                },
+                {
+                    "agent": "Tiger",
+                    "spy": "Lion"
+                },
+                {
+                    "agent": "Penguin",
+                    "spy": "Puffin"
+                }
+            ]
+        },
+        "food": {
+            "words": [
+                "Pizza",
+                "Sushi",
+                "Burger",
+                "Pasta",
+                "Tacos",
+                "Salad",
+                "Steak",
+                "Ramen",
+                "Curry",
+                "Sandwich",
+                "Pancakes",
+                "Waffles",
+                "Croissant",
+                "Dumpling",
+                "Burrito"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Pizza",
+                    "spy": "Flatbread"
+                },
+                {
+                    "agent": "Sushi",
+                    "spy": "Sashimi"
+                },
+                {
+                    "agent": "Burger",
+                    "spy": "Sandwich"
+                },
+                {
+                    "agent": "Pasta",
+                    "spy": "Noodles"
+                },
+                {
+                    "agent": "Tacos",
+                    "spy": "Burrito"
+                }
+            ]
+        },
+        "places": {
+            "words": [
+                "Beach",
+                "Mountain",
+                "Desert",
+                "Forest",
+                "City",
+                "Island",
+                "Valley",
+                "Canyon",
+                "Lake",
+                "River",
+                "Ocean",
+                "Volcano",
+                "Glacier",
+                "Meadow",
+                "Cave"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Beach",
+                    "spy": "Island"
+                },
+                {
+                    "agent": "Mountain",
+                    "spy": "Hill"
+                },
+                {
+                    "agent": "Desert",
+                    "spy": "Dunes"
+                },
+                {
+                    "agent": "Forest",
+                    "spy": "Woods"
+                },
+                {
+                    "agent": "Lake",
+                    "spy": "Pond"
+                }
+            ]
+        },
+        "objects": {
+            "words": [
+                "Clock",
+                "Mirror",
+                "Lamp",
+                "Chair",
+                "Table",
+                "Book",
+                "Phone",
+                "Camera",
+                "Bicycle",
+                "Guitar",
+                "Piano",
+                "Umbrella",
+                "Backpack",
+                "Wallet",
+                "Watch"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Clock",
+                    "spy": "Watch"
+                },
+                {
+                    "agent": "Guitar",
+                    "spy": "Ukulele"
+                },
+                {
+                    "agent": "Phone",
+                    "spy": "Tablet"
+                },
+                {
+                    "agent": "Bicycle",
+                    "spy": "Motorcycle"
+                },
+                {
+                    "agent": "Lamp",
+                    "spy": "Candle"
+                }
+            ]
+        },
+        "professions": {
+            "words": [
+                "Doctor",
+                "Teacher",
+                "Engineer",
+                "Artist",
+                "Chef",
+                "Pilot",
+                "Scientist",
+                "Musician",
+                "Architect",
+                "Lawyer",
+                "Nurse",
+                "Firefighter",
+                "Photographer",
+                "Writer",
+                "Athlete"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Doctor",
+                    "spy": "Nurse"
+                },
+                {
+                    "agent": "Teacher",
+                    "spy": "Professor"
+                },
+                {
+                    "agent": "Chef",
+                    "spy": "Cook"
+                },
+                {
+                    "agent": "Pilot",
+                    "spy": "Captain"
+                },
+                {
+                    "agent": "Artist",
+                    "spy": "Painter"
+                }
+            ]
+        },
+        "sports": {
+            "words": [
+                "Soccer",
+                "Basketball",
+                "Tennis",
+                "Swimming",
+                "Baseball",
+                "Volleyball",
+                "Hockey",
+                "Golf",
+                "Boxing",
+                "Skiing",
+                "Surfing",
+                "Cricket",
+                "Rugby",
+                "Badminton",
+                "Cycling"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Soccer",
+                    "spy": "Football"
+                },
+                {
+                    "agent": "Tennis",
+                    "spy": "Badminton"
+                },
+                {
+                    "agent": "Swimming",
+                    "spy": "Diving"
+                },
+                {
+                    "agent": "Hockey",
+                    "spy": "Lacrosse"
+                },
+                {
+                    "agent": "Skiing",
+                    "spy": "Snowboarding"
+                }
+            ]
+        },
+        "nature": {
+            "words": [
+                "Sunset",
+                "Rainbow",
+                "Thunder",
+                "Lightning",
+                "Snow",
+                "Rain",
+                "Wind",
+                "Clouds",
+                "Stars",
+                "Moon",
+                "Sun",
+                "Aurora",
+                "Fog",
+                "Tornado",
+                "Hurricane"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Thunder",
+                    "spy": "Lightning"
+                },
+                {
+                    "agent": "Snow",
+                    "spy": "Hail"
+                },
+                {
+                    "agent": "Moon",
+                    "spy": "Sun"
+                },
+                {
+                    "agent": "Tornado",
+                    "spy": "Hurricane"
+                },
+                {
+                    "agent": "Fog",
+                    "spy": "Mist"
+                }
+            ]
+        },
+        "technology": {
+            "words": [
+                "Computer",
+                "Smartphone",
+                "Tablet",
+                "Laptop",
+                "Robot",
+                "Drone",
+                "Smartwatch",
+                "Headphones",
+                "Speaker",
+                "Television",
+                "Console",
+                "Keyboard",
+                "Mouse",
+                "Monitor",
+                "Printer"
+            ],
+            "spyPairs": [
+                {
+                    "agent": "Computer",
+                    "spy": "Laptop"
+                },
+                {
+                    "agent": "Smartphone",
+                    "spy": "Tablet"
+                },
+                {
+                    "agent": "Headphones",
+                    "spy": "Earbuds"
+                },
+                {
+                    "agent": "Television",
+                    "spy": "Monitor"
+                },
+                {
+                    "agent": "Keyboard",
+                    "spy": "Keypad"
+                }
+            ]
+        }
+    }
+}
